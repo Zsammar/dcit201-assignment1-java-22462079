@@ -18,14 +18,5 @@ public double calculateFare(double km) {
   return fare;
 }
 
-@Override
-public String getDetails() {
-  return super.getDetails() + " | A/C: " + (airConditioned ? "Yes" : "No");
 
-  }
-
-  @Override
-  public String getRegistrationNumber() {
-    return "X";
-  }
 }
